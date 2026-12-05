@@ -19,3 +19,4 @@ timestamp,voltage_ch0,voltage_ch1,percent_ch0,percent_ch1,percent_mean,valid,wat
 2026-12-05T17:08:30Z,1.5677,0.9161,88.9,77.2,83,true,false,0,potpi-esp01
 2026-12-05T18:08:30Z,1.5677,0.9161,88.9,77.2,83,true,false,0,potpi-esp01
 2026-12-05T19:08:30Z,1.5677,0.9177,88.9,77,83,true,false,0,potpi-esp01
+2026-12-05T20:08:30Z,1.5677,0.9194,88.9,76.9,82.9,true,false,0,potpi-esp01
